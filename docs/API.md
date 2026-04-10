@@ -4,8 +4,6 @@ FastAPI app: `app.main:app`. Routes have **no global prefix**. Interactive docs:
 
 Base URL in examples: `http://127.0.0.1:8000` (adjust host/port as needed).
 
----
-
 ## Health
 
 | Method | Path      | Description      |
